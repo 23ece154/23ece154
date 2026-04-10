@@ -23,7 +23,7 @@ I enjoy solving problems with code and constantly improving my skills.
 - MERN Stack
 - Full Stack Development
 - API testing
-- Test Automation
+- UI Automation Test 
 
 ---
 
