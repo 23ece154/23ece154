@@ -16,36 +16,29 @@ I enjoy solving problems with code and constantly improving my skills.
 - Node.js
 - Express
 - MongoDB
-- Bootstrap
 
 ---
 
 ## 🧠 What I’m Currently Learning
 - MERN Stack
 - Full Stack Development
-- Cloud Deployment
-- DevOps Basics
+- API testing
+- Test Automation
 
 ---
 
 ## 📂 Projects & Highlights
 Here are some projects I’ve built:
-
-### 🔗 Portfolio Website  
-Showcases my projects, about me, and contact info.  
-➡️ _Check it out in my repos_
-
-### 💼 Internship Project – OCTANET  
-My coding journey during the OCTANET internship.
-
-### 🧾 Bank Application  
-A Java & DBMS based bank application project.
-
+- 🔹 AI Log Analyzer  
+  🤖 AI-powered log analysis tool  
+  🔗 https://ai-log-analyzer-one.vercel.app  
+  ⭐ [GitHub Repo](https://github.com/23ece154/ai-log-analyzer)
+  
 ---
 
 ## 📫 Connect with Me
-- 💼 LinkedIn: _Add your LinkedIn link here_
-- 📧 Email: _Add your email here_
+- 💼 LinkedIn:https://www.linkedin.com/in/sri-karthika-lakshmanasamy-42a400291?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
+- 📧 Email: srikarthika.l2023ece@sece.ac.in
 
 ---
 
